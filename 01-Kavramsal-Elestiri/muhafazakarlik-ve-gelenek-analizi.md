@@ -135,6 +135,27 @@ flowchart TD
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Onlara 'Allah'ın indirdiğine ve Resul'e gelin' denildiğinde, 'Atalarımızı üzerinde bulduğumuz yol bize yeter' derler. Peki ya ataları hiçbir şey bilmiyor ve doğru yolu da bulamıyor idiyse!"*
+> — **Kur'an-ı Kerim** — *Mâide Suresi, 5/104*
+
+> *"Hakikati şahıslarla değil, şahısları hakikatle tanı. Hakikati bil ki, hakikat ehlini de bilesin."*
+> — **Hz. Ali (r.a.) / İmam Gazzâlî** — *el-Munkız mine'd-Dalâl*
+
+> *"Taklit, ruhun ölümüdür. Kendi ruh köklerinden beslenmeyen bir taklitçilik, ne medeniyet kurabilir ne de hür bir şahsiyet yetiştirebilir."*
+> — **Nurettin Topçu** — *Kültür ve Medeniyet*
+
+> *"İslam'da hareket ilkesi içtihattır; zamanın akışına sabit ilkeler ışığında yaratıcı cevaplar veremeyen bir toplum, tarihin öznesi olamaz."*
+> — **Muhammed İkbal** — *İslam'da Dinî Düşüncenin Yeniden Doğuşu*
+
+> *"Devam ederek değişmek, değişerek devam etmek... Bir medeniyetin canlılığı, kökleriyle bağı koparmadan yenilenebilme kudretindedir."*
+> — **Ahmet Hamdi Tanpınar** — *Beş Şehir*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Okumalar ve Repo Bağlantıları
 
 - **Modül Girişi:** [`01-Kavramsal-Elestiri/README.md`](./README.md)

@@ -81,6 +81,27 @@ Aşağıdaki matris, kadim hikmet ve usul bilincinin çağdaş disiplinlerle bul
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Doğrudan doğruya Kur'an'dan alıp ilhamı / Asrın idrakine söyletmeliyiz İslam'ı."*
+> — **Mehmed Âkif Ersoy** — *Safahat (Âsım)*
+
+> *"Hikmet (felsefe) ile şeriat, birbirinin arkadaşı ve sütkardeşidir."*
+> — **İbn Rüşd** — *Faslu'l-Makâl*
+
+> *"Müslümanlar, kendi bilim tarihlerini bilmedikleri için Batı karşısında derin bir aşağılık kompleksine kapıldılar; oysa bugünkü bilimin temellerinde İslam medeniyetinin sekiz yüz yıllık kesintisiz katkısı vardır."*
+> — **Fuat Sezgin** — *Bilim Tarihi Sohbetleri*
+
+> *"Astronominin meseleleri, fizik ilminin önceden kabul edilmiş varsayımlarına dayanmak zorunda değildir; gözlem ve matematiksel delil kendi başına yol göstericidir."*
+> — **Ali Kuşçu** — *Şerhu't-Tecrîd / el-Fethiyye*
+
+> *"İslam ümmetinin yaşadığı bütün krizlerin kökünde 'edebin kaybı' yatar; edep, hem ilimde hem hayatta her şeyin hakkını ve mertebesini tanımaktır."*
+> — **Seyyid Muhammed Nakîb el-Attâs** — *İslam ve Sekülerizm*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ### İlgili Bağlantılar
 - [Bölüm Ana Sayfası: 03 — Organik Aydın İnşası](./README.md)
 - [Önceki Sütun: 01 — Zihnî Egemenlik ve Kavramsal Bağımsızlık](./01-zihni-egemenlik.md)

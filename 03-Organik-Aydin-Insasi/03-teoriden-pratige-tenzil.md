@@ -96,6 +96,27 @@ Teoriden pratiğe geçiş sürecinde organik aydının dikkatle sakınması gere
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"İnsan için ancak kendi çalışmasının (emeğinin) karşılığı vardır."*
+> — **Kur'an-ı Kerim** — *Necm Suresi, 53/39*
+
+> *"Şüphesiz Allah, biriniz bir iş yaptığında onu en güzel ve sağlam (itkan ile) yapmasını sever."*
+> — **Hz. Muhammed (s.a.v.)** — *Beyhakî, Şuabü'l-îmân; Taberânî, el-Mu'cemü'l-evsat*
+
+> *"Uygulamaya dökülmeyen her teknik bilgi, doğru ile yanlış arasında askıda kalır."*
+> — **İsmâil el-Cezerî** — *el-Câmi' beyne'l-İlm ve'l-Ameli'n-Nâfi' fî Sınâati'l-Hiyel*
+
+> *"Ey oğul! Amelsiz ilim delilik, ilimsiz amel ise bâtıldır. Gerçek eğitim, zihni yalnızca malumatla doldurmak değil; kalbi arındırmak ve ahlakı güzelleştirmektir."*
+> — **İmam Gazzâlî** — *Eyyühe'l-Veled*
+
+> *"Hak ile sabır dileyip bize gelen bizdendir; akıl ve ahlak ile çalışıp bizi geçen bizdendir."*
+> — **Ahi Evran** — *Ahilik ve Fütüvvet İlkeleri*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Metinler
 
 * [Kurucu Manifesto](../MANIFESTO.md)

@@ -133,6 +133,27 @@ Geçmişin fiziksel şartlarını birebir geri getirmek mümkün olmadığı gib
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Allah, evlerinizi sizin için bir huzur ve sükûnet yeri kıldı..."*
+> — **Kur'an-ı Kerim** — *Nahl Suresi, 16/80*
+
+> *"İnsan şehri inşa ederken, aslında şehir de insanı inşa eder."*
+> — **Turgut Cansever** — *İslam'da Şehir ve Mimari*
+
+> *"Mutluluk, kendisi için istenen en yüce iyidir; hiçbir zaman başka bir şeye ulaşmak için araç kılınmaz. Erdemli şehir ise halkının gerçek mutluluğa ulaşmak için birbirine yardım ettiği şehirdir."*
+> — **Fârâbî** — *el-Medînetü'l-Fâzıla*
+
+> *"Şehir, sadece taş ve topraktan ibaret bir yığın değildir; o, içinde yaşayanların ruhuyla, ahlakıyla ve hatıralarıyla nefes alan canlı bir varlıktır."*
+> — **Sâmiha Ayverdi** — *İstanbul Geceleri*
+
+> *"Vakıf, insanın kendi mülkünden Allah rızası ve toplumun ebedî faydası için vazgeçerek merhameti ve dayanışmayı kalıcı bir kuruma dönüştürmesidir."*
+> — **Bahaeddin Yediyıldız** — *XVIII. Yüzyılda Türkiye'de Vakıf Müessesesi*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Okumalar ve Repo Bağlantıları
 
 * [İmar ve Umran İncelemeleri — Modül Girişi](./README.md)

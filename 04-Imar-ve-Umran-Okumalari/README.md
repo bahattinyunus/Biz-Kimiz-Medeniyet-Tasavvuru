@@ -104,9 +104,34 @@ Bu klasörde yer alan çalışmalar, teorik temelden ahlaki çözümlemeye ve or
 
 ---
 
+## 💬 Modüle Dair Seçme Alıntılar
+
+> *"Sizi yeryüzünden (topraktan) inşa eden ve orada sizi imar edici kılan O'dur."*
+> — **Kur'an-ı Kerim** — *Hûd Suresi, 11/61*
+
+> *"Umran, yalnızca taş ve topraktan binalar dikmek değil; insanların bir arada, güvenlik, adalet, sanat ve ilim içinde mamur bir hayat kurmasıdır."*
+> — **İbn Haldun** — *Mukaddime*
+
+> *"Mimari, varlığı güzelleştirme sorumluluğudur; dünyayı güzelleştirmek ise insanın Allah'a karşı en temel ödevlerinden biridir."*
+> — **Turgut Cansever** — *Kubbeyi Yere Koymamak*
+
+> *"Dünya bir köprüdür; bu köprüden geçerken geride insanlara fayda veren, Allah'ın rızasına uygun kalıcı eserler bırakmak gerekir."*
+> — **Mimar Sinan** — *Tezkiretü'l-Bünyân*
+
+> *"Şehirler, medeniyetlerin yalnızca mekânsal sahnesi değil; o medeniyetin varlık, bilgi ve değer tasavvurunun taşta, sokakta ve insan ilişkilerinde somutlaşmış hâlidir."*
+> — **Ahmet Davutoğlu** — *Medeniyetler ve Şehirler*
+
+> *"Kent, yalnızca fiziksel bir barınak ya da ticaret merkezi değil; insanın manevi, kültürel ve toplumsal hayatının yoğunlaştığı bir hafıza ve karşılaşma mekânıdır."*
+> — **Lewis Mumford** — *Tarih Boyunca Kent (The City in History)*
+
+Daha fazla kurucu metin ve tematik alıntı için bkz. [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md).
+
+---
+
 ## İlgili Bağlantılar
 
 - [Ana Sayfa — Biz Kimiz? Medeniyet Tasavvuru](../README.md)
+- [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
 - [Sonraki Okuma: 01 — Beton Değil, Umran](./01-beton-degil-umran.md)
 - [02 — Mekân ve Ahlak İlişkisi](./02-mekan-ahlak-iliskisi.md)
 - [03 — Çağdaş Şehir ve Teknoloji İmarı](./03-cagdas-sehir-ve-teknoloji-imari.md)

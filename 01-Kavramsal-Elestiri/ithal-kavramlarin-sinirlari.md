@@ -101,6 +101,27 @@ flowchart LR
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"İzm'ler idrakimize giydirilmiş deli gömlekleridir."*
+> — **Cemil Meriç** — *Bu Ülke*
+
+> *"Kamus bir milletin hafızası, yani kendisidir; heyecanıyla, hassasiyetiyle, şuuruyla. Kamusa uzanan el, namusa uzanmıştır."*
+> — **Cemil Meriç** — *Bu Ülke*
+
+> *"Sömürgecilik, ancak sömürgeleştirilebilirlik (kâbiliyyet li'l-isti'mâr) zeminini bulduğu toplumlarda kök salabilir."*
+> — **Malik bin Nebi** — *Kültür Sorunu*
+
+> *"Başkasının ürettiği kavramları sorgulamadan tercüme eden bir akıl, yaratıcı (ibdaî) olamaz; gerçek düşünce, ancak kendi dilinin ve değer dünyasının içinden kavram üretmekle başlar."*
+> — **Taha Abdurrahman** — *Fıkhu'l-Felsefe / Modernitenin Ruhu*
+
+> *"Şarkiyatçılık, yalnızca akademik bir disiplin değil; Batı'nın Doğu'yu tanımlamak, yeniden yapılandırmak ve onun üzerinde otorite kurmak için ürettiği bir söylem biçimidir."*
+> — **Edward Said** — *Şarkiyatçılık (Oryantalizm)*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Okumalar ve Repo Bağlantıları
 
 - **Modül Girişi:** [`01-Kavramsal-Elestiri/README.md`](./README.md)

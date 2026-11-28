@@ -106,6 +106,27 @@ Bugün insanlık, her alanda mizanı yitirmiş bir çağın sancılarını yaşa
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Şüphesiz Allah adaleti, iyiliği (ihsanı) ve akrabaya yardım etmeyi emreder; çirkin işleri, kötülüğü ve azgınlığı yasaklar."*
+> — **Kur'an-ı Kerim** — *Nahl Suresi, 16/90*
+
+> *"Onlar harcadıklarında ne israf ne de cimrilik edenlerdir; ikisi arasında orta (dengeli) bir yol tutarlar."*
+> — **Kur'an-ı Kerim** — *Furkân Suresi, 25/67*
+
+> *"İslam, Doğu ile Batı arasında, din ile bilim, ahlak ile siyaset, ruh ile beden arasında kurulan bütüncül bir dengedir."*
+> — **Aliya İzzetbegoviç** — *Doğu ve Batı Arasında İslam*
+
+> *"İslam iktisadının özü, ne insanı sermayeye köle eden kapitalizm ne de mülkiyeti ve iradeyi devlete boğduran sosyalizmdir; onun özü, mülkü emanet bilen, infak ve zekâtla serveti dolaşıma sokan adalet ve bereket nizamıdır."*
+> — **Sezai Karakoç** — *İslam Toplumunun Ekonomik Strüktürü*
+
+> *"Kültür değişmesi, kendi değerlerinden vazgeçmek değil; kendi medeniyet şahsiyetini koruyarak çağın ilim ve tekniğini özümsemekle sağlıklı bir zemine oturur."*
+> — **Erol Güngör** — *İslam'ın Bugünkü Meseleleri*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Kavramlar ve Bağlantılar
 
 * [Ana Sayfa: Biz Kimiz? — Medeniyet Tasavvuru](../README.md)

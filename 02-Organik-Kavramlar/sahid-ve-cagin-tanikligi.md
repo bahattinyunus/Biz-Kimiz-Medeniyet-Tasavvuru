@@ -98,6 +98,27 @@ Herkesin sürekli konuştuğu, yargıladığı ve kanaat bildirdiği dijital gü
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Bir topluluğa duyduğunuz kin, sizi adaletsiz davranmaya itmesin. Adaletli olun; bu, takvaya en yakın olandır."*
+> — **Kur'an-ı Kerim** — *Mâide Suresi, 5/8*
+
+> *"Hakkında kesin bilgin olmayan şeyin ardına düşme. Çünkü kulak, göz ve gönül, bunların hepsi ondan sorumludur."*
+> — **Kur'an-ı Kerim** — *İsrâ Suresi, 17/36*
+
+> *"Bizim mücadelemiz sadece hayatta kalmak için değil, insan kalmak içindir. Düşmanlarımıza benzemekten korktuğumuz kadar ölümden korkmuyoruz."*
+> — **Aliya İzzetbegoviç** — *Tarihe Tanıklığım*
+
+> *"Müslüman, çağın rüzgârına göre yön değiştiren değil; hakikatin ölçüsüyle çağı sorgulayan insandır."*
+> — **İsmet Özel** — *Taşları Yemek Yasak*
+
+> *"Aydın olmak için önce insan olmak lazım. İnsan mukaddesi olandır. İnsan hırlaşmaz, konuşur; maruz kalmaz, seçer."*
+> — **Cemil Meriç** — *Mağaradakiler*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Kavramlar ve Bağlantılar
 
 * [Ana Sayfa: Biz Kimiz? — Medeniyet Tasavvuru](../README.md)

@@ -147,6 +147,27 @@ Bu bölümde ortaya konulan ilkelerin kâğıt üzerinde kalmaması için yazıl
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Teknik, masum ve tarafsız bir araç değildir; her teknik, içinde doğduğu medeniyetin dünya görüşünü ve insan tasavvurunu taşır."*
+> — **İsmet Özel** — *Üç Mesele: Teknik, Medeniyet, Yabancılaşma*
+
+> *"Teknoloji yalnızca tarafsız bir araç değildir; her yeni teknoloji, insanın düşünme biçimini, iletişimini ve kültürün önceliklerini derinden dönüştüren bir ideoloji taşır."*
+> — **Neil Postman** — *Teknopoli (Technopoly)*
+
+> *"Modern çağda teknik artık insanın hedeflerine hizmet eden bir vasıta olmaktan çıkıp, kendi verimlilik yasalarını her alana dayatan özerk bir sisteme dönüşmüştür."*
+> — **Jacques Ellul** — *Teknoloji Toplumu (The Technological Society)*
+
+> *"Çağdaş ekolojik kriz, aslında modern insanın tabiatla kurduğu manevi bağı koparmasından doğan derin bir ruh krizinin dışa vurumudur."*
+> — **Seyyid Hüseyin Nasr** — *İnsan ve Tabiat (Man and Nature)*
+
+> *"Gözetim kapitalizmi, insan tecrübesini bedava hammadde olarak görüp davranışsal veriye dönüştürür; bu düzende insan artık müşteri değil, işlenen ham maddedir."*
+> — **Shoshana Zuboff** — *Gözetim Kapitalizmi Çağı (The Age of Surveillance Capitalism)*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Okumalar ve Repo Bağlantıları
 
 * [İmar ve Umran İncelemeleri — Modül Girişi](./README.md)

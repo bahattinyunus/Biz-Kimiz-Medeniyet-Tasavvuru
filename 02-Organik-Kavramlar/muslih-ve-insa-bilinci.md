@@ -109,6 +109,27 @@ Kalıcı ıslah, bireysel kahramanlıklarla değil, **sağlam kurumlarla** yaşa
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Şüphesiz bir toplum kendindekini değiştirmedikçe, Allah onların durumunu değiştirmez."*
+> — **Kur'an-ı Kerim** — *Ra'd Suresi, 13/11*
+
+> *"Kıyamet koparken sizden birinizin elinde bir hurma fidanı varsa, kıyamet kopmadan önce onu dikmeye gücü yetiyorsa mutlaka diksin."*
+> — **Hz. Muhammed (s.a.v.)** — *Ahmed b. Hanbel, Müsned, III, 183; Buhârî, el-Edebü'l-müfred, 479*
+
+> *"Zulüm, umranın (medeniyetin) yıkımının habercisidir."*
+> — **İbn Haldun** — *Mukaddime*
+
+> *"İnsan, kendi medeniyetinin dirilişine önce kendi ruhundan, kendi ahlakından ve kendi tefekküründen başlamalıdır."*
+> — **Sezai Karakoç** — *Diriliş Neslinin Amentüsü*
+
+> *"Dünya bir köprüdür; bu köprüden geçerken geride insanlara fayda veren, Allah'ın rızasına uygun kalıcı eserler bırakmak gerekir."*
+> — **Mimar Sinan** — *Tezkiretü'l-Bünyân*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Bağlantılar
 
 - [Bölüm Ana Sayfası — Organik Kavramlar](./README.md)

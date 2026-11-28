@@ -64,9 +64,34 @@ Bu müfredat, pasif bir "bitirilmesi gereken kitap/kurs listesi" değil; **tefek
 
 ---
 
+## 💬 Modüle Dair Seçme Alıntılar
+
+> *"Nereden gelirse gelsin —isterse bize uzak milletlerden ve farklı toplumlardan gelsin— hakikati benimsemekten ve ona sahip çıkmaktan utanmamalıyız. Zira hakikati arayan için hakikatten daha değerli bir şey yoktur."*
+> — **Kindî** — *Fî'l-Felsefeti'l-Ûlâ (İlk Felsefe Üzerine)*
+
+> *"Hakikati arayan kişi, eskilerin kitaplarını okurken onlara sırf iyi niyetle bağlanan değil; aksine onlara karşı kuşku duyan, her iddiayı delil ve deneyle sınayan kişidir."*
+> — **İbnü'l-Heysem** — *eş-Şükûk alâ Batlamyus*
+
+> *"Benim maksadım, bir hasmı çürütmek ya da önyargıyla hüküm vermek değil; gerçeği olduğu gibi, hakkaniyet ve titizlikle ortaya koymaktır."*
+> — **Bîrûnî** — *Tahkîku Mâ li'l-Hind*
+
+> *"Teknik, masum ve tarafsız bir araç değildir; her teknik, içinde doğduğu medeniyetin dünya görüşünü ve insan tasavvurunu taşır."*
+> — **İsmet Özel** — *Üç Mesele: Teknik, Medeniyet, Yabancılaşma*
+
+> *"Kendi felsefesini ve bilim dilini kuramayan bir millet, başka medeniyetlerin tebaası olmaya mahkûmdur."*
+> — **Şaban Teoman Duralı** — *Çağdaş Küresel Medeniyet*
+
+> *"Medeniyetler dışarıdan gelen darbelerle değil, içeriden gelen çürümeyle ve çağın meydan okumalarına yaratıcı cevaplar veremeyerek intihar ederler."*
+> — **Arnold Toynbee** — *Tarih Bilinci (A Study of History)*
+
+Daha fazla kurucu metin ve tematik alıntı için bkz. [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md).
+
+---
+
 ## 🔗 İlgili Modüller
 
 * [Ana Sayfa — Biz Kimiz? Medeniyet Tasavvuru](../README.md)
+* [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
 * [Kurucu Manifesto](../MANIFESTO.md)
 * [Kavramsal Eleştiri: İthal Kavramların Sınırları](../01-Kavramsal-Elestiri/ithal-kavramlarin-sinirlari.md)
 * [Organik Kavramlar: Muvahhid, Muslih, Şâhid, Ümmet-i Vasat](../02-Organik-Kavramlar/muvahhid-ve-ozgurluk.md)

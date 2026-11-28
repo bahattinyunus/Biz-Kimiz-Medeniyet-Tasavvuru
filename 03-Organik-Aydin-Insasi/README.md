@@ -79,8 +79,33 @@ Bu klasör altında yer alan dört temel metin, Organik Aydın inşasının her 
 
 ---
 
+## 💬 Modüle Dair Seçme Alıntılar
+
+> *"Hakikati şahıslarla değil, şahısları hakikatle tanı. Hakikati bil ki, hakikat ehlini de bilesin."*
+> — **Hz. Ali (r.a.) / İmam Gazzâlî** — *el-Munkız mine'd-Dalâl*
+
+> *"Aydın olmak için önce insan olmak lazım. İnsan mukaddesi olandır. İnsan hırlaşmaz, konuşur; maruz kalmaz, seçer."*
+> — **Cemil Meriç** — *Mağaradakiler*
+
+> *"Bir milletin gerçek bağımsızlığı, ancak kendi maarifini, yani kendi insan ve hakikat tasavvurunu inşa etmesiyle mümkündür."*
+> — **Nurettin Topçu** — *Türkiye'nin Maarif Davası*
+
+> *"Müslümanlar, kendi bilim tarihlerini bilmedikleri için Batı karşısında derin bir aşağılık kompleksine kapıldılar; oysa bugünkü bilimin temellerinde İslam medeniyetinin sekiz yüz yıllık kesintisiz katkısı vardır."*
+> — **Fuat Sezgin** — *Bilim Tarihi Sohbetleri*
+
+> *"İlim ilim bilmektir, ilim kendin bilmektir / Sen kendini bilmezsin, ya nice okumaktır."*
+> — **Yunus Emre** — *Divan*
+
+> *"İnsan, kendi medeniyetinin dirilişine önce kendi ruhundan, kendi ahlakından ve kendi tefekküründen başlamalıdır."*
+> — **Sezai Karakoç** — *Diriliş Neslinin Amentüsü*
+
+Daha fazla kurucu metin ve tematik alıntı için bkz. [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md).
+
+---
+
 ### İlgili Bağlantılar
 - [Ana Dizin — Biz Kimiz? Medeniyet Tasavvuru](../README.md)
+- [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
 - [Sonraki Metin: 01 — Zihnî Egemenlik ve Kavramsal Bağımsızlık](./01-zihni-egemenlik.md)
 - [02 — Çift Kanatlı Yetkinlik: Hem Vahiy Hem Çağ](./02-cift-kanatli-yetkinlik.md)
 - [03 — Teoriden Pratiğe Tenzil](./03-teoriden-pratige-tenzil.md)

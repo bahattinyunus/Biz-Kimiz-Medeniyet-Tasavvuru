@@ -98,9 +98,34 @@ Dolayısıyla hedef, bu kavramlardan birini seçip diğerlerini ihmal etmek değ
 
 ---
 
+## 💬 Modüle Dair Seçme Alıntılar
+
+> *"Böylece sizi orta (dengeli ve adil) bir ümmet kıldık ki, insanlara şahitler olasınız, Peygamber de size şahit olsun."*
+> — **Kur'an-ı Kerim** — *Bakara Suresi, 2/143*
+
+> *"Ben ancak gücüm yettiğince ıslah etmek istiyorum. Başarım ancak Allah'ın yardımıyladır."*
+> — **Kur'an-ı Kerim** — *Hûd Suresi, 11/88*
+
+> *"Şüphe etmeyen nazar (derin inceleme) etmez; nazar etmeyen basiret kazanamaz; basiret kazanmayan ise körlük ve şaşkınlık içinde kalır."*
+> — **İmam Gazzâlî** — *Mîzânü'l-Amel*
+
+> *"Hakikat, hakikate ters düşmez; aksine ona uygun düşer ve ona şahitlik eder."*
+> — **İbn Rüşd** — *Faslu'l-Makâl*
+
+> *"Özgürlük olmadan ahlak olmaz; ahlakın olmadığı yerde ise gerçek anlamda insandan söz edilemez."*
+> — **Aliya İzzetbegoviç** — *Doğu ve Batı Arasında İslam*
+
+> *"Kendini tanı ve benliğini yükselt; zira kul, yalnızca Allah'a teslim oldukça bütün sahte otoritelerden özgürleşir."*
+> — **Muhammed İkbal** — *Esrâr-ı Hodî (Benliğin Sırları)*
+
+Daha fazla kurucu metin ve tematik alıntı için bkz. [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md).
+
+---
+
 ## İlgili Bağlantılar
 
 - [Ana Sayfa — Biz Kimiz? Medeniyet Tasavvuru](../README.md)
+- [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
 - [Sonraki Okuma: Muvahhid ve Özgürlük](./muvahhid-ve-ozgurluk.md)
 - [Muslih ve İnşa Bilinci](./muslih-ve-insa-bilinci.md)
 - [Şâhid ve Çağın Tanıklığı](./sahid-ve-cagin-tanikligi.md)

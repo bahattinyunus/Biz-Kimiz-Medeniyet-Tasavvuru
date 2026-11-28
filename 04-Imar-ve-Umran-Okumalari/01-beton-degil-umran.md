@@ -145,6 +145,27 @@ flowchart TD
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Sizi yeryüzünden (topraktan) inşa eden ve orada sizi imar edici kılan O'dur."*
+> — **Kur'an-ı Kerim** — *Hûd Suresi, 11/61*
+
+> *"Mimari, varlığı güzelleştirme sorumluluğudur; dünyayı güzelleştirmek ise insanın Allah'a karşı en temel ödevlerinden biridir."*
+> — **Turgut Cansever** — *Kubbeyi Yere Koymamak*
+
+> *"Gökdelenler, insanın tabiatla, toprakla ve komşusuyla kurduğu bağı koparan kibir anıtlarıdır; İslam şehri ise insan ölçeğinde, yatay ve tevazulu bir yaşam alanıdır."*
+> — **Turgut Cansever** — *Şehir ve Mimari Üzerine Düşünceler*
+
+> *"Umran, yalnızca taş ve topraktan binalar dikmek değil; insanların bir arada, güvenlik, adalet, sanat ve ilim içinde mamur bir hayat kurmasıdır."*
+> — **İbn Haldun** — *Mukaddime*
+
+> *"Kent, yalnızca fiziksel bir barınak ya da ticaret merkezi değil; insanın manevi, kültürel ve toplumsal hayatının yoğunlaştığı bir hafıza ve karşılaşma mekânıdır."*
+> — **Lewis Mumford** — *Tarih Boyunca Kent (The City in History)*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Okumalar ve Bağlantılar
 
 - [Bölüm Girişi: 04 — İmar ve Umran Okumaları](./README.md)

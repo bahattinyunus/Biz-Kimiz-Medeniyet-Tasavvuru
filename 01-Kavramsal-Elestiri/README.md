@@ -68,9 +68,33 @@ Bu klasör altında yer alan iki temel çalışma, kavramsal bağımlılığın 
 
 ---
 
+## 💬 Modüle Dair Seçme Alıntılar
+
+> *"İzm'ler idrakimize giydirilmiş deli gömlekleridir."*
+> — **Cemil Meriç** — *Bu Ülke*
+
+> *"Kamus bir milletin hafızası, yani kendisidir; heyecanıyla, hassasiyetiyle, şuuruyla. Kamusa uzanan el, namusa uzanmıştır."*
+> — **Cemil Meriç** — *Bu Ülke*
+
+> *"Sömürgecilik, ancak sömürgeleştirilebilirlik (kâbiliyyet li'l-isti'mâr) zeminini bulduğu toplumlarda kök salabilir."*
+> — **Malik bin Nebi** — *Kültür Sorunu*
+
+> *"Şarkiyatçılık, yalnızca akademik bir disiplin değil; Batı'nın Doğu'yu tanımlamak, yeniden yapılandırmak ve onun üzerinde otorite kurmak için ürettiği bir söylem biçimidir."*
+> — **Edward Said** — *Şarkiyatçılık (Oryantalizm)*
+
+> *"Ümmetin yaşadığı bugünkü bunalımın temelinde siyasi ya da iktisadi sebeplerden önce, zihnî ve fikrî bir bunalım yatmaktadır."*
+> — **İsmail Raci el-Fârûkî** — *Bilginin İslamileştirilmesi*
+
+> *"Başkasının ürettiği kavramları sorgulamadan tercüme eden bir akıl, yaratıcı (ibdaî) olamaz; gerçek düşünce, ancak kendi dilinin ve değer dünyasının içinden kavram üretmekle başlar."*
+> — **Taha Abdurrahman** — *Fıkhu'l-Felsefe / Modernitenin Ruhu*
+
+Daha fazla kurucu metin ve tematik alıntı için bkz. [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md).
+
+---
+
 ## İlgili Modüller ve Bağlantılar
 
-- **Ana Sayfa ve Manifesto:** [`README.md`](../README.md) · [`MANIFESTO.md`](../MANIFESTO.md)
+- **Ana Sayfa ve Manifesto:** [`README.md`](../README.md) · [`MANIFESTO.md`](../MANIFESTO.md) · [`HIKMET-VE-ALINTILAR.md`](../HIKMET-VE-ALINTILAR.md)
 - **Sonraki Adım — Organik Kavram İnşası:**
   - [`Muvahhid ve Özgürlük`](../02-Organik-Kavramlar/muvahhid-ve-ozgurluk.md)
   - [`Muslih ve İnşa Bilinci`](../02-Organik-Kavramlar/muslih-ve-insa-bilinci.md)

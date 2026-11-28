@@ -98,6 +98,27 @@ flowchart TD
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"De ki: Hiç bilenlerle bilmeyenler bir olur mu? Doğrusu ancak akıl sahipleri öğüt alır."*
+> — **Kur'an-ı Kerim** — *Zümer Suresi, 39/9*
+
+> *"Nereden gelirse gelsin —isterse bize uzak milletlerden ve farklı toplumlardan gelsin— hakikati benimsemekten ve ona sahip çıkmaktan utanmamalıyız. Zira hakikati arayan için hakikatten daha değerli bir şey yoktur."*
+> — **Kindî** — *Fî'l-Felsefeti'l-Ûlâ (İlk Felsefe Üzerine)*
+
+> *"Hakikati arayan kişi, eskilerin kitaplarını okurken onlara sırf iyi niyetle bağlanan değil; aksine onlara karşı kuşku duyan, her iddiayı delil ve deneyle sınayan kişidir."*
+> — **İbnü'l-Heysem** — *eş-Şükûk alâ Batlamyus*
+
+> *"Şüphe etmeyen nazar (derin inceleme) etmez; nazar etmeyen basiret kazanamaz; basiret kazanmayan ise körlük ve şaşkınlık içinde kalır."*
+> — **İmam Gazzâlî** — *Mîzânü'l-Amel*
+
+> *"Hakikat, hakikate ters düşmez; aksine ona uygun düşer ve ona şahitlik eder."*
+> — **İbn Rüşd** — *Faslu'l-Makâl*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Kavramlar ve Bağlantılar
 
 * [Ana Sayfa: Biz Kimiz? — Medeniyet Tasavvuru](../README.md)

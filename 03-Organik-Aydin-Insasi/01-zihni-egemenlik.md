@@ -82,6 +82,27 @@ flowchart LR
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Ümmetin yaşadığı bugünkü bunalımın temelinde siyasi ya da iktisadi sebeplerden önce, zihnî ve fikrî bir bunalım yatmaktadır."*
+> — **İsmail Raci el-Fârûkî** — *Bilginin İslamileştirilmesi*
+
+> *"Kendi felsefesini ve bilim dilini kuramayan bir millet, başka medeniyetlerin tebaası olmaya mahkûmdur."*
+> — **Şaban Teoman Duralı** — *Çağdaş Küresel Medeniyet*
+
+> *"Bir milletin gerçek bağımsızlığı, ancak kendi maarifini, yani kendi insan ve hakikat tasavvurunu inşa etmesiyle mümkündür."*
+> — **Nurettin Topçu** — *Türkiye'nin Maarif Davası*
+
+> *"Her medeniyet kendi ruhuyla yaşar; başkasının uygarlığını kopyalamaya kalkışan toplum, kendi umranını yıkarken taklit ettiği uygarlığa da ulaşamaz."*
+> — **Cemil Meriç** — *Umrandan Uygarlığa*
+
+> *"Mağlup olan milletler, daima galip gelenleri giyimlerinde, alışkanlıklarında, düşüncelerinde ve yaşayış biçimlerinde taklit etmeye meyleder; çünkü nefis, galip olanı daima kemal sahibi sanır."*
+> — **İbn Haldun** — *Mukaddime*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ### İlgili Bağlantılar
 - [Bölüm Ana Sayfası: 03 — Organik Aydın İnşası](./README.md)
 - [Sonraki Sütun: 02 — Çift Kanatlı Yetkinlik: Hem Vahiy Hem Çağ](./02-cift-kanatli-yetkinlik.md)

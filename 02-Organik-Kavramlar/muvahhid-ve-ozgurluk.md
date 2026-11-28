@@ -106,6 +106,27 @@ Tevhidî özgürlük soyut bir felsefi kavrayış olarak kalmaz; karakterde ve d
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Dinde zorlama yoktur. Doğru yol, eğri yoldan apaçık ayrılmıştır. Artık kim tağutu inkâr edip Allah'a inanırsa, kopmayan sağlam kulpa yapışmış olur."*
+> — **Kur'an-ı Kerim** — *Bakara Suresi, 2/256*
+
+> *"Özgürlük olmadan ahlak olmaz; ahlakın olmadığı yerde ise gerçek anlamda insandan söz edilemez."*
+> — **Aliya İzzetbegoviç** — *Doğu ve Batı Arasında İslam*
+
+> *"Kendini tanı ve benliğini yükselt; zira kul, yalnızca Allah'a teslim oldukça bütün sahte otoritelerden özgürleşir."*
+> — **Muhammed İkbal** — *Esrâr-ı Hodî (Benliğin Sırları)*
+
+> *"Gerçek isyan, kör bir yıkıcılık değil; adaletsizliğe, zulme ve esarete karşı mesuliyet ve merhametle ayağa kalkan ahlaki bir iradedir."*
+> — **Nurettin Topçu** — *İsyan Ahlakı*
+
+> *"Dünyayı elinde tut, fakat kalbine koyma; zira kalbe giren dünya insanı esir eder, elde duran dünya ise hayra vesile olur."*
+> — **Abdülkâdir Geylânî** — *Fütûhu'l-Gayb*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Bağlantılar
 
 - [Bölüm Ana Sayfası — Organik Kavramlar](./README.md)

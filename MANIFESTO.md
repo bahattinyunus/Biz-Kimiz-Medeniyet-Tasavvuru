@@ -1,3 +1,5 @@
+![Biz Kimiz? — Medeniyet Ufku](./assets/manifesto-ufuk.jpg)
+
 # Biz Kimiz? — Kurucu Manifesto
 
 > *"Kendi kavramlarını inşa edemeyenler, başkalarının kurguladığı dünyanın figüranı olmaya mahkûmdur."*
@@ -9,6 +11,12 @@ Bu manifesto; bir savunma metni değil, bir **kopuş ve kuruculuk beyanıdır**.
 ---
 
 ## 1. Kopuş: Neyi Reddediyoruz?
+
+> *"İzm'ler idrakimize giydirilmiş deli gömlekleridir."*
+> — **Cemil Meriç** — *Bu Ülke*
+
+> *"Sömürgecilik, ancak sömürgeleştirilebilirlik (kâbiliyyet li'l-isti'mâr) zeminini bulduğu toplumlarda kök salabilir."*
+> — **Malik bin Nebi** — *Kültür Sorunu*
 
 Yeni bir medeniyet tasavvurunun ilk adımı, zihni felç eden iki sahte kutuptan bilinçli bir şekilde ayrışmaktır. Müslüman özne ne başkasının geleceğinin taklitçisi ne de kendi geçmişinin müze bekçisidir. Bu doğrultuda iki yerleşik tipolojiyi açıkça reddediyoruz:
 
@@ -37,6 +45,12 @@ Kendi medeniyet köklerine, inancına ve halkının irfanına yabancılaşmış;
 ---
 
 ## 2. Kimlik: Biz Kimiz?
+
+> *"Özgürlük olmadan ahlak olmaz; ahlakın olmadığı yerde ise gerçek anlamda insandan söz edilemez."*
+> — **Aliya İzzetbegoviç** — *Doğu ve Batı Arasında İslam*
+
+> *"İnsan, kâinattaki hazır bir düzene yalnızca boyun eğen pasif bir seyirci değil; kendi benliğini (hodî) inşa ederek kaderini ve dünyayı şekillendiren yaratıcı bir öznedir."*
+> — **Muhammed İkbal** — *İslam'da Dinî Düşüncenin Yeniden Doğuşu*
 
 Biz; dışarıdan biçilen sosyolojik kalıpları reddederek kendi öz kaynaklarından beslenen, İslam düşünce geleneğindeki **Münevver** ve **Âlim-i Âmil** (ilmiyle amel eden bilgin) mirasını 21. yüzyılın imkân ve meydan okumalarıyla sentezleyen **Organik Aydınlarız**.
 
@@ -71,6 +85,12 @@ flowchart TD
 
 ## 3. Yöntem: Nasıl İnşa Edeceğiz?
 
+> *"Taklit, ruhun ölümüdür. Kendi ruh köklerinden beslenmeyen bir taklitçilik, ne medeniyet kurabilir ne de hür bir şahsiyet yetiştirebilir."*
+> — **Nurettin Topçu** — *Kültür ve Medeniyet*
+
+> *"Mimari, varlığı güzelleştirme sorumluluğudur; dünyayı güzelleştirmek ise insanın Allah'a karşı en temel ödevlerinden biridir."*
+> — **Turgut Cansever** — *Kubbeyi Yere Koymamak*
+
 Bir tasavvur, yönteme ve eyleme dönüşmediği sürece yalnızca estetik bir temenni olarak kalır. Organik Aydın inşası, birbirini tamamlayan dört temel metodolojik sütun üzerinde yükselir:
 
 ### 1. Zihnî Egemenlik (Kavramsal Bağımsızlık)
@@ -99,6 +119,9 @@ flowchart LR
 
 ## 4. Medeniyet İlkeleri — Yedi Maddelik Ahitname
 
+> *"Zulüm, umranın (medeniyetin) yıkımının habercisidir."*
+> — **İbn Haldun** — *Mukaddime*
+
 Bu atölyede bir araya gelen her düşünen, üreten ve inşa eden özne için bağlayıcı kurucu ilkelerimiz şunlardır:
 
 1. **Tevhid ve Epistemik Özgürlük:** Hiçbir beşerî otoriteyi, ideolojiyi, sermaye gücünü veya teknolojik determinizmi mutlak hakikat kabul etmez; aklımızı ve irademizi yalnızca hakka bağlarız.
@@ -125,6 +148,9 @@ Bu manifestoyu yalnızca okumak değil, kendi hayat ve üretim ufkumuzda sınama
 
 ## 6. Çağrı ve Repo Haritası
 
+> *"İnsan, kendi medeniyetinin dirilişine önce kendi ruhundan, kendi ahlakından ve kendi tefekküründen başlamalıdır."*
+> — **Sezai Karakoç** — *Diriliş Neslinin Amentüsü*
+
 Kelimelerini yeniden kuranlar, dünyasını da yeniden kuracaktır. **`Biz-Kimiz-Medeniyet-Tasavvuru`**, pasif bir metin arşivi değil; yeni nesil münevverlerin birbirini tahkik, istişare ve üretimle beslediği açık kaynaklı bir **fikir ve inşa atölyesidir**.
 
 Kavramlarını berraklaştırmak, çağın meydan okumalarına özgün cevaplar geliştirmek ve düşünceden mekâna uzanan bir inşa sürecine omuz vermek isteyen herkesi bu atölyeye davet ediyoruz.
@@ -135,9 +161,11 @@ Kavramlarını berraklaştırmak, çağın meydan okumalarına özgün cevaplar 
   * [Ana Sayfa ve Genel Bakış (`README.md`)](./README.md)
   * [Katkı Rehberi ve Müzakere Ahlakı (`KATKI-REHBERI.md`)](./KATKI-REHBERI.md)
   * [Kavramlar Sözlüğü (`KAVRAMLAR-SOZLUGU.md`)](./KAVRAMLAR-SOZLUGU.md)
-* **5 Ana Modül:**
+  * [Hikmet ve Alıntılar Antolojisi (`HIKMET-VE-ALINTILAR.md`)](./HIKMET-VE-ALINTILAR.md)
+* **6 Ana Modül:**
   1. [01 — Kavramsal Eleştiri (`01-Kavramsal-Elestiri/`)](./01-Kavramsal-Elestiri/) — *İthal kavramların sınırları, muhafazakârlık ve gelenek analizi.*
   2. [02 — Organik Kavramlar (`02-Organik-Kavramlar/`)](./02-Organik-Kavramlar/) — *Muvahhid, Muslih, Şâhid, Muhakkik ve Ümmet-i Vasat incelemeleri.*
   3. [03 — Organik Aydın İnşası (`03-Organik-Aydin-Insasi/`)](./03-Organik-Aydin-Insasi/) — *Zihnî egemenlik, çift kanatlı yetkinlik, tenzil ve irfan metodolojisi.*
   4. [04 — İmar ve Umran Okumaları (`04-Imar-ve-Umran-Okumalari/`)](./04-Imar-ve-Umran-Okumalari/) — *Beton değil umran, mekân-ahlak ilişkisi ve çağdaş şehir/teknoloji imarı.*
   5. [05 — Klasik ve Modern Metinler (`05-Klasik-ve-Modern-Metinler/`)](./05-Klasik-ve-Modern-Metinler/) — *Kurucu mütefekkirlerden sentezlenmiş okuma ve tefekkür müfredatı.*
+  6. [06 — Medeniyet Tasavvuru ve Nizam (`06-Medeniyet-Tasavvuru-ve-Nizam/`)](./06-Medeniyet-Tasavvuru-ve-Nizam/) — *Adalet, devlet, iktisat, eğitim, aile, sanat ve gelecek nizamı.*

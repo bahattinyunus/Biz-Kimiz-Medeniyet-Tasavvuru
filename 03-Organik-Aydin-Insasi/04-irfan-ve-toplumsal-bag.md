@@ -91,6 +91,27 @@ Organik bağ, soyut bir "halk sevgisi" beyanıyla değil, mekân ve kurum içind
 
 ---
 
+## 💬 Konuya Dair Hikmet ve Alıntılar
+
+> *"Rabbinin yoluna hikmetle ve güzel öğütle davet et; onlarla en güzel biçimde mücadele et."*
+> — **Kur'an-ı Kerim** — *Nahl Suresi, 16/125*
+
+> *"Ben gelmedim dava için, benim işim sevi için / Dostun evi gönüllerdir, gönüller yapmaya geldim."*
+> — **Yunus Emre** — *Divan*
+
+> *"Ârifler hem arıdır hem arıtıcıdır."*
+> — **Hacı Bektaş-ı Velî** — *Makâlât*
+
+> *"İnsanı yaşat ki devlet yaşasın."*
+> — **Şeyh Edebâlî** — *Osman Gazi'ye Nasihat*
+
+> *"Savm u salât u hac ile sanma biter zâhid işin / İnsan-ı kâmil olmaya lâzım olan irfan imiş."*
+> — **Niyâzî-i Mısrî** — *Divan*
+
+📚 Daha fazla kurucu metin ve kaynaklı alıntı için: [Hikmet ve Alıntılar Antolojisi](../HIKMET-VE-ALINTILAR.md)
+
+---
+
 ## İlgili Metinler
 
 * [Kurucu Manifesto](../MANIFESTO.md)
