@@ -388,3 +388,7 @@ Bu proje, kolektif bir **şûra, tahkik ve inşa** zeminidir. Yeni bir kavram an
   <br />
   <sub><em>Biz Kimiz? — Medeniyet Tasavvuru ve Organik Aydın İnşası · CC BY-SA 4.0</em></sub>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
